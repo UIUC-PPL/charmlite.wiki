@@ -10,4 +10,4 @@ CharmLite Existing Features:
 * Over-decomposed collections with generic indices:
   - Broadcasts and Reductions over them
 * TMP-based entry method, chare-type, and callback function registration
-* Typed callbacks
+* Typed callbacks and reductions
