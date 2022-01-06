@@ -9,3 +9,5 @@ CharmLite Missing Features:
 CharmLite Existing Features:
 * Overdecomposed collections with generic indices:
   - Broadcasts and Reductions over them
+* TMP-based entry methods
+* Typed callbacks
