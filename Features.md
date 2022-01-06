@@ -4,10 +4,10 @@ CharmLite Missing Features:
 * Load Balancers
 * Location Managers
 * Parameter Marshalling
-* A Nice Overview Document 🙃
+* Documentation 🙃
 
 CharmLite Existing Features:
-* Overdecomposed collections with generic indices:
+* Over-decomposed collections with generic indices:
   - Broadcasts and Reductions over them
-* TMP-based entry methods
+* TMP-based entry method, chare-type, and callback function registration
 * Typed callbacks
