@@ -10,6 +10,7 @@ CharmLite Missing Features:
 * Sections
 * Message Priorities
   * Perhaps through Senders/Receivers (C++23)
+* Chare Insertion/Deletion
 
 Features underway:
 * Parameter Marshaling (Nikunj)
