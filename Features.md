@@ -1,12 +1,18 @@
 CharmLite Missing Features:
-* Message Priorities
-* Zero-Copying
-* Load Balancers
-* Sections
+* Zero-Copying (Justin)
+* Support for Migratability:
+  * Demo with Migrate Me
+* Projections Tracing (Lead to Unified)
+* Load Balancers:
+  * RotateLB or RandomLB in the simplest
+  * Simulacrum of LB-DB could be used
 * Documentation 🙃
+* Sections
+* Message Priorities
+  * Perhaps through Senders/Receivers (C++23)
 
 Features underway:
-* Parameter Marshaling
+* Parameter Marshaling (Nikunj)
 
 CharmLite Existing Features:
 * Location Manager
