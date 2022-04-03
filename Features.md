@@ -1,7 +1,5 @@
 CharmLite Missing Features:
 * Zero-Copying (Justin)
-* Support for Migratability:
-  * Demo with Migrate Me
 * Projections Tracing (Lead to Unified)
 * Load Balancers:
   * RotateLB or RandomLB in the simplest
@@ -20,3 +18,5 @@ CharmLite Existing Features:
 * Over-decomposed collections with generic indices (and collectives over them)
 * TMP-based entry method, chare-type, and callback function registration
 * Typed callbacks and reductions
+* Support for Migratability:
+  * Demo with Migrate Me
